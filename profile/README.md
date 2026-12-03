@@ -88,4 +88,14 @@
       Webhooks, caught and replayed. Deliver them to localhost and replay any of them.
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Stoffbergie/site"><strong>site</strong></a><br>
+      Deploy static files to a live URL in one command.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Stoffbergie/maildust"><strong>maildust</strong></a><br>
+      A fast, keyboard-first mail client for macOS, built on the mail Apple Mail already keeps.
+    </td>
+  </tr>
 </table>
