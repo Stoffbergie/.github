@@ -39,61 +39,73 @@
 
 <table width="100%">
   <tr>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/tailview.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/tailview"><strong>tailview</strong></a><br>
       Private tailnet screen sharing for Mac, web, and iPhone.
     </td>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/strus.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/strus"><strong>strus</strong></a><br>
       Structural regression detection for web apps.
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/sysprompt.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/sysprompt"><strong>sysprompt</strong></a><br>
       Prompt and system-instruction tooling for sharper AI workflows.
     </td>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/keep.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/keep"><strong>keep</strong></a><br>
       Files from your terminal, kept forever.
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/reach.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/reach"><strong>reach</strong></a><br>
       Reach any shell from anywhere. Temporary shell access over HTTPS.
     </td>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/record.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/record"><strong>record</strong></a><br>
       Privacy-first activity tracking for macOS.
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/better-teams.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/better-teams"><strong>better-teams</strong></a><br>
       A calmer, faster Microsoft Teams desktop app with a focused custom UI.
     </td>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/project-zap.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/project-zap"><strong>project-zap</strong></a><br>
       TanStack Start, Convex, WorkOS, and shadcn/ui in one usable starter.
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/beam.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/beam"><strong>beam</strong></a><br>
       Your localhost, on the internet. Share a local port with a public URL.
     </td>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/hook.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/hook"><strong>hook</strong></a><br>
       Webhooks, caught and replayed. Deliver them to localhost and replay any of them.
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/site.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/site"><strong>site</strong></a><br>
       Deploy static files to a live URL in one command.
     </td>
-    <td width="50%">
+    <td width="64" valign="top"><img width="48" height="48" src="https://raw.githubusercontent.com/Stoffbergie/icons/main/png/maildust.png" alt=""></td>
+    <td valign="top">
       <a href="https://github.com/Stoffbergie/maildust"><strong>maildust</strong></a><br>
       A fast, keyboard-first mail client for macOS, built on the mail Apple Mail already keeps.
     </td>
